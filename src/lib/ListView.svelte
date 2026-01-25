@@ -86,7 +86,7 @@
 
 <div class="p-4 space-y-4">
   <div>
-    <h3 class="text-lg font-semibold mb-2">Existing Forwarders</h3>
+    <h3 class="text-lg font-semibold mb-2 dark:text-white">Existing Forwarders</h3>
   </div>
 
   {#if error}
@@ -96,12 +96,12 @@
   {/if}
 
   <section>
-    <label for="domain-select" class="block mb-2 text-sm font-medium">Select Domain:</label>
+    <label for="domain-select" class="block mb-2 text-sm font-medium dark:text-gray-200">Select Domain:</label>
     <select 
       id="domain-select" 
       bind:value={selectedDomain}
       onchange={onDomainChange}
-      class="w-full p-2 border border-gray-300 rounded dark:bg-gray-700 dark:border-gray-600">
+      class="w-full p-2 border border-gray-300 rounded dark:bg-gray-700 dark:border-gray-600 dark:text-white">
       <option value="">Choose a domain...</option>
       {#each domains as domain}
         <option value={domain}>{domain}</option>
@@ -110,14 +110,14 @@
   </section>
   
   {#if !selectedDomain}
-    <p class="text-gray-500 text-center py-4">Please select a domain to view forwarders</p>
+    <p class="text-gray-500 dark:text-gray-400 text-center py-4">Please select a domain to view forwarders</p>
   {:else if forwarders.length === 0}
-    <p class="text-gray-500 text-center py-4">No forwarders found for this domain</p>
+    <p class="text-gray-500 dark:text-gray-400 text-center py-4">No forwarders found for this domain</p>
   {:else}
     <div class="space-y-1">
       {#each forwarders as forwarder}
         <div class="p-2 border border-gray-200 rounded dark:border-gray-700">
-          <p class="font-medium text-sm">{forwarder.alias}@{selectedDomain}</p>
+          <p class="font-medium text-sm dark:text-gray-200">{forwarder.alias}@{selectedDomain}</p>
           <p class="text-xs text-gray-600 dark:text-gray-400">{forwarder.destinations.join(', ')}</p>
         </div>
       {/each}

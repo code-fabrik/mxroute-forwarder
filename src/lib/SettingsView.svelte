@@ -3,6 +3,6 @@
 </script>
 
 <div class="p-4">
-  <h3 class="text-lg font-semibold mb-4">Settings</h3>
+  <h3 class="text-lg font-semibold mb-4 dark:text-white">Settings</h3>
   <SettingsForm />
 </div>

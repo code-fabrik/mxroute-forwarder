@@ -101,7 +101,7 @@
 
 <div class="p-4 space-y-4">
   <div>
-    <h3 class="text-lg font-semibold mb-2">Create New Forwarder</h3>
+    <h3 class="text-lg font-semibold mb-2 dark:text-white">Create New Forwarder</h3>
   </div>
   
   {#if error}
@@ -111,15 +111,15 @@
   {/if}
   
   <section>
-    <label for="generated-alias" class="block mb-2 text-sm font-medium">Alias:</label>
+    <label for="generated-alias" class="block mb-2 text-sm font-medium dark:text-gray-200">Alias:</label>
     <div class="flex items-center gap-2">
       <input 
         type="text" 
         id="generated-alias"
         bind:value={alias}
-        class="flex-1 min-w-0 p-2 border border-gray-300 rounded dark:bg-gray-700 dark:border-gray-600">
-      <span class="text-lg font-semibold shrink-0">@</span>
-      <select {onchange} id="domain" bind:value={selectedDomain} class="flex-1 min-w-0 p-2 border border-gray-300 rounded dark:bg-gray-700 dark:border-gray-600">
+        class="flex-1 min-w-0 p-2 border border-gray-300 rounded dark:bg-gray-700 dark:border-gray-600 dark:text-white">
+      <span class="text-lg font-semibold shrink-0 dark:text-white">@</span>
+      <select {onchange} id="domain" bind:value={selectedDomain} class="flex-1 min-w-0 p-2 border border-gray-300 rounded dark:bg-gray-700 dark:border-gray-600 dark:text-white">
         <option value="">Choose a domain...</option>
         {#each domains as domain}
           <option value={domain}>{domain}</option>
@@ -135,14 +135,14 @@
   </section>
 
   <section>
-    <label for="destination" class="block mb-2 text-sm font-medium">Destination Email:</label>
+    <label for="destination" class="block mb-2 text-sm font-medium dark:text-gray-200">Destination Email:</label>
     <input 
       type="email" 
       id="destination"
       bind:value={destination}
       oninput={onDestinationChange}
       placeholder="user@example.com"
-      class="w-full p-2 border border-gray-300 rounded dark:bg-gray-700 dark:border-gray-600">
+      class="w-full p-2 border border-gray-300 rounded dark:bg-gray-700 dark:border-gray-600 dark:text-white">
   </section>
 
   <section>
